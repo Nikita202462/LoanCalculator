@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loan Calculator System | Smart Financial Planning</title>
+    <meta name="description" content="Calculate your loan EMI, interest, and total payment with our advanced Loan Calculator System. Get a detailed monthly breakdown and visual charts.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-content">
+            <a href="index.html" class="logo">
+                <i class="fas fa-calculator"></i>
+                LoanCalc
+            </a>
+            <div class="nav-links">
+                <a href="index.html" class="active">Home</a>
+                <a href="calculator.html">Calculator</a>
+                <a href="breakdown.html">Breakdown</a>
+                <a id="auth-link" href="login.html">Login</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero container animate-fade-in">
+            <h1>Loan Calculator System</h1>
+            <p>Plan your financial future with precision. Calculate EMIs, explore detailed breakdowns, and visualize your repayment journey in seconds.</p>
+            <div style="display: flex; gap: 1rem; justify-content: center;">
+                <a href="calculator.html" class="btn btn-primary">
+                    <i class="fas fa-play"></i> Get Started
+                </a>
+                <a href="breakdown.html" class="btn btn-outline">
+                    <i class="fas fa-list-ul"></i> View Breakdown
+                </a>
+            </div>
+        </section>
+
+        <section class="container" style="padding-bottom: 6rem;">
+            <div class="features-grid">
+                <div class="card feature-card animate-fade-in" style="animation-delay: 0.1s;">
+                    <div class="feature-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>EMI Calculation</h3>
+                    <p>Instant calculations using standard bank formulas. Get accurate results for monthly installments.</p>
+                </div>
+
+                <div class="card feature-card animate-fade-in" style="animation-delay: 0.2s;">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-pie"></i>
+                    </div>
+                    <h3>Detailed Breakdown</h3>
+                    <p>See exactly how much goes toward principal and interest each month with our amortization table.</p>
+                </div>
+
+                <div class="card feature-card animate-fade-in" style="animation-delay: 0.3s;">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-halved"></i>
+                    </div>
+                    <h3>Simple & Fast</h3>
+                    <p>User-friendly interface designed for speed and clarity. No complex jargon, just clear numbers.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer style="text-align: center; padding: 3rem 0; border-top: 1px solid var(--glass-border); color: var(--text-muted);">
+        <p>&copy; 2024 LoanCalc System. Built with <i class="fas fa-heart" style="color: #ef4444;"></i> for financial clarity.</p>
+    </footer>
+
+    <script src="js/auth.js"></script>
+</body>
+</html>

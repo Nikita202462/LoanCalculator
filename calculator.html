@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loan Calculator | Professional Financial Tool</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-content">
+            <a href="index.html" class="logo">
+                <i class="fas fa-calculator"></i>
+                LoanCalc
+            </a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="calculator.html" class="active">Calculator</a>
+                <a href="breakdown.html">Breakdown</a>
+                <a id="auth-link" href="login.html">Login</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container" style="padding: 4rem 0;">
+        <div class="profile-header animate-fade-in">
+            <h1>Loan Calculator</h1>
+            <p>Enter your loan details to calculate your monthly EMI and total interest.</p>
+        </div>
+
+        <div class="calc-grid animate-fade-in" style="animation-delay: 0.1s;">
+            <!-- Form Card -->
+            <div class="card">
+                <form id="loan-form">
+                    <div class="form-group">
+                        <label for="loan-amount">Loan Amount (₹)</label>
+                        <input type="number" id="loan-amount" class="form-control" placeholder="e.g. 500000" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="interest-rate">Interest Rate (% p.a.)</label>
+                        <input type="number" step="0.1" id="interest-rate" class="form-control" placeholder="e.g. 10.5" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="loan-tenure">Loan Tenure</label>
+                        <div style="display: flex; gap: 0.5rem;">
+                            <input type="number" id="loan-tenure" class="form-control" placeholder="Duration" required>
+                            <select id="tenure-type" class="form-control" style="width: auto; min-width: 120px;">
+                                <option value="years">Years</option>
+                                <option value="months">Months</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div style="display: flex; gap: 1rem; margin-top: 2rem;">
+                        <button type="button" id="calculate-btn" class="btn btn-primary" style="flex: 2;">
+                            Calculate EMI
+                        </button>
+                        <button type="button" id="reset-btn" class="btn btn-outline" style="flex: 1;">
+                            Reset
+                        </button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Results Card -->
+            <div id="results-section" class="card results-card" style="display: none;">
+                <h3 style="margin-bottom: 2rem; color: var(--primary);">Calculation Results</h3>
+                
+                <div class="result-item">
+                    <div class="result-label">Monthly EMI</div>
+                    <div id="monthly-emi" class="result-value">₹0.00</div>
+                </div>
+
+                <div class="result-item">
+                    <div class="result-label">Total Interest Payable</div>
+                    <div id="total-interest" class="result-value">₹0.00</div>
+                </div>
+
+                <div class="result-item">
+                    <div class="result-label">Total Payment (Principal + Interest)</div>
+                    <div id="total-payment" class="result-value">₹0.00</div>
+                </div>
+
+                <div style="margin-top: 2rem; height: 250px; position: relative;">
+                    <canvas id="emiChart"></canvas>
+                </div>
+
+                <div style="margin-top: 2rem; text-align: center;">
+                    <button id="view-breakdown-btn" class="btn btn-outline" style="width: 100%; display: none;">
+                        <i class="fas fa-table"></i> View Detailed Breakdown
+                    </button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/auth.js"></script>
+    <script src="js/calculator.js"></script>
+</body>
+</html>

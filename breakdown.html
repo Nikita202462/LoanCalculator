@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EMI Breakdown | Detailed Amortization Table</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-content">
+            <a href="index.html" class="logo">
+                <i class="fas fa-calculator"></i>
+                LoanCalc
+            </a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="calculator.html">Calculator</a>
+                <a href="breakdown.html" class="active">Breakdown</a>
+                <a id="auth-link" href="login.html">Login</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container" style="padding: 4rem 0;">
+        <div class="profile-header animate-fade-in">
+            <h1>EMI Breakdown</h1>
+            <p>Your detailed monthly amortization schedule.</p>
+        </div>
+
+        <div id="breakdown-summary" class="animate-fade-in" style="margin-bottom: 3rem;">
+            <div class="card" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 2rem; text-align: center;">
+                <div>
+                    <p class="result-label">Principal</p>
+                    <h3 id="summary-amount">₹0.00</h3>
+                </div>
+                <div>
+                    <p class="result-label">Total Interest</p>
+                    <h3 id="summary-interest">₹0.00</h3>
+                </div>
+                <div>
+                    <p class="result-label">Total Payment</p>
+                    <h3 id="summary-total" style="color: var(--primary);">₹0.00</h3>
+                </div>
+                <div>
+                    <p class="result-label">Tenure</p>
+                    <h3 id="summary-tenure">0 Months</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="table-container animate-fade-in" style="animation-delay: 0.2s;">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Month</th>
+                        <th>EMI (₹)</th>
+                        <th>Principal (₹)</th>
+                        <th>Interest (₹)</th>
+                        <th>Remaining Balance (₹)</th>
+                    </tr>
+                </thead>
+                <tbody id="breakdown-body">
+                    <!-- Dynamic content -->
+                </tbody>
+            </table>
+        </div>
+
+        <div style="margin-top: 3rem; text-align: center;">
+            <a href="calculator.html" class="btn btn-primary">
+                <i class="fas fa-arrow-left"></i> Recalculate
+            </a>
+        </div>
+    </main>
+
+    <script src="js/auth.js"></script>
+    <script src="js/breakdown.js"></script>
+</body>
+</html>
